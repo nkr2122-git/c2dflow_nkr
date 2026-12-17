@@ -1,0 +1,17 @@
+{
+  "_source": "OpenROAD-flow-scripts flow/platforms/asap7/setRC.tcl (ASAP7 1x, liberty units: kohm, fF, um). Converted here to ohm/um and fF/um.",
+  "_scale": 4,
+  "M1": {"r_per_um": 70.4175, "c_per_um": 0.0},
+  "M2": {"r_per_um": 29.7127, "c_per_um": 0.174942},
+  "M3": {"r_per_um": 31.2870, "c_per_um": 0.155554},
+  "M4": {"r_per_um": 18.0365, "c_per_um": 0.178475},
+  "M5": {"r_per_um": 18.9935, "c_per_um": 0.164264},
+  "M6": {"r_per_um": 11.8796, "c_per_um": 0.187426},
+  "M7": {"r_per_um": 12.5096, "c_per_um": 0.162979},
+  "M8": {"r_per_um": 8.44765, "c_per_um": 0.103962},
+  "M9": {"r_per_um": 8.89556, "c_per_um": 0.0928446},
+  "V1": {"r_per_cut": 17.2}, "V2": {"r_per_cut": 17.2}, "V3": {"r_per_cut": 17.2},
+  "V4": {"r_per_cut": 11.8}, "V5": {"r_per_cut": 11.8},
+  "V6": {"r_per_cut": 8.2},  "V7": {"r_per_cut": 8.2},
+  "V8": {"r_per_cut": 6.3},  "V9": {"r_per_cut": 6.3}
+}
